@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/c25-setup",
+  "stack": [
+    ".json(4)",
+    ".html(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "C25 Confirmed Script",
+  "file_count": 19,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-setup/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-setup-pingpang-demo/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-setup-shizuku/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-multi-repo/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-pingpang-demo/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-shizuku/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-single-repo/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-ssh/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-termux-obsidian-sync/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup-vscode/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-setup/README.md"
+  ],
+  "synced_at": "2026-12-21T21:21:16.041832"
+}
